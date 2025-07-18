@@ -1,4 +1,4 @@
-### Hi there 👋
+### Greetings 👋
 
 <!--
 **tonyxiahua/tonyxiahua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 -->
 ![](https://visitor-badge.laobi.icu/badge?page_id=tonyxiahua.visitor-badge)
 
-Thanks for visiting my page. 
-I am self-motivated and passionate software enginner who is detail-oriented, creative, disciplined, and ready to take on any challenges. 
+My name is Xia Hua. I am a Data Scientist & Engineer 
+I am self-motivated and passionate Data Science Enginner who is detail-oriented, creative, disciplined, and ready to take on any challenges. 
 Currently I am looking for a Computer Science related jobs. 
 I have high motivation to learning new things, and I have fair skills to help companies to achieve their goals, especially solid computer science skills and deep understanding in popular algorithms and data structures. 
 Also, with strong project experiences and proficient communication skills. 
