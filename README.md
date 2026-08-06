@@ -1,36 +1,34 @@
-### Greetings 👋
+### Hi, I’m Xia Hua 👋
 
-<!--
-**tonyxiahua/tonyxiahua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI data systems and analytical tools for battery engineering.
 
-Here are some ideas to get you started:
+My work sits at the intersection of battery data, computer science, and applied analytics. I have worked with large-scale battery telemetry, BMU measurements, lab-device data, Snowflake pipelines, Streamlit tools, Tableau dashboards, and machine-learning workflows for engineering analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![](https://visitor-badge.laobi.icu/badge?page_id=tonyxiahua.visitor-badge)
+I am especially interested in:
 
-My name is Xia Hua. I am a Data Scientist & Engineer 
-I am self-motivated and passionate Data Science Enginner who is detail-oriented, creative, disciplined, and ready to take on any challenges. 
-Currently I am looking for a Computer Science related jobs. 
-I have high motivation to learning new things, and I have fair skills to help companies to achieve their goals, especially solid computer science skills and deep understanding in popular algorithms and data structures. 
-Also, with strong project experiences and proficient communication skills. 
-I strive to leave a lasting impact on anything and everything I put my effort into.
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=tonyxiahua&show_icons=true&locale=en&layout=compact&hide=html&langs_count=6&theme=radical&hide_border=true" align="left">
-- 🔭 I’m currently working on LeetCode
-- 🌱 I’m currently learning Python
-- 👯 I’m looking to collaborate on MC-Fish
-- 🤔 I’m looking for help with Machine Learning
-- 💬 Ask me about how to cook
+- Battery engineering data and health analytics
+- AI-assisted engineering workflows
+- Large-scale data pipelines and visualization systems
+- Practical software tools for devices, automation, networking, and security
 
-<img src="https://github-readme-stats-mrdulin.vercel.app/api?username=tonyxiahua&count_private=true&show_icons=true&hide_border=true&show_icons=true&theme=radical&layout=compact" align="middle">
+Outside my main professional track, I use programming as a way to explore small but concrete systems: Nintendo Switch / ACNH automation, Bluetooth controller tooling, macOS device utilities, SSH protection tools, and game bots. These side projects reflect how I like to learn—by turning curiosity into working tools.
 
+#### Selected side projects
 
+- [`360WIFI-MAC`](https://github.com/tonyxiahua/360WIFI-MAC) — macOS support for 360 Portable Wi-Fi Adapter.
+- [`Small_Little_Cage`](https://github.com/tonyxiahua/Small_Little_Cage) — SSH protection with dynamic iptables rules.
+- [`IPCage`](https://github.com/tonyxiahua/IPCage) — port 22 protection against attackers.
+- [`BlahBlahBlah_ACNH`](https://github.com/tonyxiahua/BlahBlahBlah_ACNH) — Nintendo Switch Online / ACNH chat automation.
+- [`Auto_ACNH`](https://github.com/tonyxiahua/Auto_ACNH) — Nintendo Switch controller emulation over Bluetooth.
 
+#### Current focus
 
+- Building better Battery × AI workflows
+- Improving engineering analytics systems
+- Writing cleaner tools that connect data, devices, and decisions
+
+#### Contact
+
+- Website: https://www.cs.ucr.edu/~xhua006/
+- Email: xhua006@ucr.edu
+- LinkedIn: https://www.linkedin.com/in/xiahua2025
