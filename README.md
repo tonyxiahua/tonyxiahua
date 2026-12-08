@@ -1,3 +1,4 @@
+
 # Xia Hua
 
 **Battery data & applied AI · XR & spatial computing · Imaging tools · Device automation**
@@ -30,6 +31,8 @@ These are development projects with different levels of maturity. A project list
 | **OlaMuseum** | Immersive exhibition and historical storytelling across spatial platforms. |
 | **Spacing** | Understanding rooms and experimenting with furniture, materials, and spatial interaction. |
 | **VocalBridge** | A web application connecting speech, translation, voice, and bilingual captions. |
+
+Devpost project stories and screenshots: [OlaMuseum](https://devpost.com/software/olamuseum) · [Spacing](https://devpost.com/software/spacing) · [VocalBridge](https://devpost.com/software/vocalbridge) · [XLAB FILM](https://devpost.com/software/xlab-film).
 
 ## Selected public work / 公开项目精选
 
